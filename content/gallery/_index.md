@@ -1,6 +1,6 @@
 +++
 title = "Gallery"
-weight = 8
+weight = 9
 +++
 
 # Gallery
